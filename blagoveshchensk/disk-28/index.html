@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Диск-28 — Шиномонтаж и ремонт дисков в Благовещенске</title>
+<meta name="description" content="«Диск-28» на Студенческой улице, 13/5: шиномонтаж, правка и прокатка дисков, ремонт порезов, выездной шиномонтаж. Рейтинг 5,0 в 2ГИС.">
+<meta name="theme-color" content="#17181a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%228%22%20fill%3D%22%2317181a%22%2F%3E%3Ctext%20x%3D%2216%22%20y%3D%2222%22%20font-family%3D%22Arial%22%20font-weight%3D%22700%22%20font-size%3D%2217%22%20fill%3D%22white%22%20text-anchor%3D%22middle%22%3E%D0%94%3C%2Ftext%3E%3C%2Fsvg%3E">
+<style>
+/* ===== Темы по нишам: только токены ===== */
+:root {
+  --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --radius: 18px;
+  --radius-sm: 12px;
+  --wrap: 1120px;
+}
+/* Автомойка: глубокий синий + чистая вода */
+[data-theme="wash"] {
+  --bg: #f4f8fb;
+  --surface: #ffffff;
+  --ink: #0d1b2a;
+  --muted: #4a5b6c;
+  --line: #dde6ee;
+  --hero-bg: #0a2238;
+  --hero-ink: #ffffff;
+  --hero-muted: #b9cde0;
+  --accent: #19c3e6;
+  --accent-ink: #04202b;
+  --accent-soft: #e2f7fc;
+  --open: #2bd67b;
+}
+/* Шиномонтаж: асфальт + сигнальный жёлтый */
+[data-theme="tire"] {
+  --bg: #f3f2ef;
+  --surface: #ffffff;
+  --ink: #17181a;
+  --muted: #55575c;
+  --line: #e2e0da;
+  --hero-bg: #17181a;
+  --hero-ink: #ffffff;
+  --hero-muted: #c4c4c0;
+  --accent: #ffc21a;
+  --accent-ink: #1a1400;
+  --accent-soft: #fff4d1;
+  --open: #4ade80;
+}
+
+/* ===== База ===== */
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+body { margin: 0; font-family: var(--font); font-size: 17px; line-height: 1.5; color: var(--ink); background: var(--bg); overflow-x: hidden; }
+img { max-width: 100%; display: block; }
+a { color: inherit; }
+.wrap { width: 100%; max-width: var(--wrap); margin: 0 auto; padding: 0 20px; }
+svg { width: 20px; height: 20px; fill: currentColor; flex: none; }
+
+/* ===== Шапка ===== */
+.topbar { position: sticky; top: 0; z-index: 20; background: color-mix(in srgb, var(--hero-bg) 92%, transparent); backdrop-filter: blur(10px); color: var(--hero-ink); }
+.topbar__in { display: flex; align-items: center; justify-content: space-between; gap: 12px; height: 60px; }
+.brand { display: flex; align-items: center; gap: 10px; text-decoration: none; min-width: 0; }
+.brand__mark { display: grid; place-items: center; width: 34px; height: 34px; border-radius: 10px; background: var(--accent); color: var(--accent-ink); font-weight: 800; flex: none; }
+.brand__name { font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.topbar__phone { display: none; font-weight: 700; text-decoration: none; white-space: nowrap; font-variant-numeric: tabular-nums; }
+
+/* ===== Кнопки ===== */
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 56px; padding: 0 26px; border-radius: 999px; font-weight: 700; font-size: 17px; text-decoration: none; border: 2px solid transparent; transition: transform .15s ease, box-shadow .15s ease; }
+.btn:active { transform: scale(.98); }
+.btn--primary { background: var(--accent); color: var(--accent-ink); box-shadow: 0 8px 24px color-mix(in srgb, var(--accent) 40%, transparent); }
+.btn--ghost { border-color: color-mix(in srgb, var(--hero-ink) 45%, transparent); color: var(--hero-ink); }
+.btn--outline { border-color: var(--ink); color: var(--ink); margin-top: 8px; }
+.btn--big { font-size: clamp(19px, 5.6vw, 24px); min-height: 64px; padding: 0 28px; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.btn:focus-visible, a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+
+/* ===== Hero ===== */
+.hero { position: relative; isolation: isolate; background: var(--hero-bg); color: var(--hero-ink); overflow: hidden; }
+.hero__in { position: relative; padding-top: 56px; padding-bottom: 48px; }
+.hero__kicker { margin: 0 0 12px; color: var(--accent); font-weight: 700; font-size: 14px; letter-spacing: .08em; text-transform: uppercase; }
+.hero__title { margin: 0; font-size: clamp(44px, 12vw, 92px); line-height: .95; letter-spacing: -.035em; font-weight: 800; overflow-wrap: anywhere; }
+.hero__lead { margin: 18px 0 0; max-width: 34ch; font-size: clamp(19px, 4.6vw, 24px); line-height: 1.35; color: var(--hero-muted); }
+.hero__actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+.hero__actions .btn { flex: 1 1 150px; }
+.hero__phone { display: inline-block; margin-top: 22px; font-size: clamp(28px, 8vw, 40px); font-weight: 800; letter-spacing: -.02em; text-decoration: none; font-variant-numeric: tabular-nums; }
+.facts { display: flex; flex-wrap: wrap; gap: 8px; margin: 26px 0 0; padding: 0; list-style: none; }
+.facts li { padding: 7px 14px; border-radius: 999px; background: color-mix(in srgb, var(--hero-ink) 12%, transparent); font-size: 15px; font-weight: 600; }
+.status { display: inline-flex; align-items: center; gap: 8px; margin: 18px 0 0; padding: 6px 14px 6px 12px; border-radius: 999px; background: color-mix(in srgb, var(--hero-ink) 12%, transparent); font-weight: 600; font-size: 15px; }
+.status__dot { width: 9px; height: 9px; border-radius: 50%; background: #f87171; }
+.status.is-open .status__dot { background: var(--open); box-shadow: 0 0 0 4px color-mix(in srgb, var(--open) 25%, transparent); }
+
+/* Hero с фото: фото на фоне с затемнением */
+.hero__media { position: absolute; inset: 0; z-index: -1; }
+.hero__media img { width: 100%; height: 100%; object-fit: cover; }
+.hero__media::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, color-mix(in srgb, var(--hero-bg) 55%, transparent) 0%, color-mix(in srgb, var(--hero-bg) 80%, transparent) 45%, var(--hero-bg) 100%); }
+.has-photo .hero__in { padding-top: 120px; }
+
+/* Hero без фото: типографика + паттерн ниши */
+.no-photo .hero::before { content: ""; position: absolute; inset: 0; z-index: -1; opacity: .55; }
+[data-theme="wash"].no-photo .hero::before {
+  background:
+    radial-gradient(circle at 85% 18%, color-mix(in srgb, var(--accent) 35%, transparent) 0 70px, transparent 71px),
+    radial-gradient(circle at 70% 42%, color-mix(in srgb, var(--accent) 22%, transparent) 0 34px, transparent 35px),
+    radial-gradient(circle at 93% 55%, color-mix(in srgb, var(--accent) 16%, transparent) 0 20px, transparent 21px),
+    radial-gradient(circle at 78% 72%, color-mix(in srgb, var(--accent) 12%, transparent) 0 52px, transparent 53px),
+    radial-gradient(circle at 60% 12%, color-mix(in srgb, var(--accent) 14%, transparent) 0 14px, transparent 15px),
+    linear-gradient(160deg, transparent 55%, color-mix(in srgb, var(--accent) 14%, transparent));
+}
+[data-theme="tire"].no-photo .hero::before {
+  background:
+    repeating-linear-gradient(115deg, transparent 0 26px, color-mix(in srgb, var(--hero-ink) 6%, transparent) 26px 40px),
+    repeating-linear-gradient(65deg, transparent 0 26px, color-mix(in srgb, var(--hero-ink) 6%, transparent) 26px 40px);
+  -webkit-mask-image: linear-gradient(90deg, transparent 30%, #000 100%);
+          mask-image: linear-gradient(90deg, transparent 30%, #000 100%);
+}
+.no-photo .hero::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 6px; background: var(--accent); }
+
+/* ===== Секции ===== */
+.section { padding: 64px 0; }
+.section__title { margin: 0 0 8px; font-size: clamp(30px, 7vw, 44px); line-height: 1.05; letter-spacing: -.025em; font-weight: 800; }
+.section__sub { margin: 0 0 28px; color: var(--muted); max-width: 52ch; }
+
+/* Галерея */
+.gallery { padding: 20px 0 0; }
+.gallery__row { display: grid; grid-auto-flow: column; grid-auto-columns: 82%; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 0 20px 6px; scrollbar-width: none; }
+.gallery__row::-webkit-scrollbar { display: none; }
+.gallery__row img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radius); scroll-snap-align: start; background: var(--line); }
+
+/* Цены */
+.price-groups { display: grid; gap: 16px; }
+.pcard { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px 20px 10px; }
+.pcard__title { margin: 0 0 6px; font-size: 20px; font-weight: 800; letter-spacing: -.01em; }
+.pcard__note { margin: 0 0 8px; color: var(--muted); font-size: 15px; }
+.prow { display: flex; align-items: baseline; gap: 10px; padding: 12px 0; border-top: 1px solid var(--line); }
+.pcard__title + .prow, .pcard__note + .prow { border-top: 0; }
+.prow__name { flex: 0 1 auto; min-width: 0; }
+.prow__dots { flex: 1 1 8px; border-bottom: 2px dotted var(--line); transform: translateY(-4px); }
+.prow__price { font-weight: 800; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.prow__price small { font-weight: 600; color: var(--muted); font-size: 14px; }
+.pcard--accent { background: var(--hero-bg); color: var(--hero-ink); border-color: transparent; }
+.pcard--accent .prow { border-color: color-mix(in srgb, var(--hero-ink) 15%, transparent); }
+.pcard--accent .prow__price small, .pcard--accent .pcard__note { color: var(--hero-muted); }
+.pcard--accent .prow__dots { border-color: color-mix(in srgb, var(--hero-ink) 20%, transparent); }
+.price-note { margin: 18px 0 0; color: var(--muted); font-size: 15px; }
+.no-prices { background: var(--accent-soft); border-radius: var(--radius); padding: 22px 20px; font-weight: 600; }
+
+/* За что хвалят */
+.praise { background: var(--surface); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.praise__list { display: grid; gap: 14px; margin: 0; padding: 0; list-style: none; counter-reset: p; }
+.praise__list li { position: relative; padding: 18px 18px 18px 64px; border-radius: var(--radius-sm); background: var(--bg); font-weight: 600; font-size: 18px; line-height: 1.35; counter-increment: p; }
+.praise__list li::before { content: counter(p); position: absolute; left: 16px; top: 50%; transform: translateY(-50%); display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; background: var(--accent); color: var(--accent-ink); font-weight: 800; }
+
+/* Отзывы */
+.rating { display: grid; gap: 20px; align-items: center; }
+.rating__score { display: flex; align-items: baseline; gap: 14px; }
+.rating__num { font-size: 88px; line-height: .9; font-weight: 800; letter-spacing: -.04em; }
+.rating__stars { color: #f5a524; font-size: 24px; letter-spacing: 2px; }
+.rating__count { margin: 4px 0 0; color: var(--muted); }
+.rating__text { margin: 0; font-size: 19px; line-height: 1.45; }
+.rating__link { display: inline-block; margin-top: 12px; font-weight: 700; }
+
+/* Контакты */
+.contacts { background: var(--surface); }
+.contacts__grid { display: grid; gap: 28px; }
+.info { margin: 20px 0 16px; display: grid; gap: 14px; }
+.info div { display: grid; gap: 2px; }
+.info dt { color: var(--muted); font-size: 14px; font-weight: 600; text-transform: uppercase; letter-spacing: .06em; }
+.info dd { margin: 0; font-size: 18px; font-weight: 600; }
+.info dd a { text-decoration: none; }
+.hours { margin: 0; padding: 0; list-style: none; }
+.msg { display: flex; flex-wrap: wrap; gap: 8px; }
+.msg a { padding: 6px 14px; border-radius: 999px; background: var(--accent-soft); font-size: 15px; }
+.map { min-height: 320px; border-radius: var(--radius); overflow: hidden; background: var(--line); }
+.map iframe { width: 100%; height: 100%; min-height: 320px; border: 0; display: block; }
+
+/* Финальный CTA */
+.cta { background: var(--hero-bg); color: var(--hero-ink); text-align: center; }
+.cta__title { margin: 0; font-size: clamp(30px, 7vw, 48px); line-height: 1.05; letter-spacing: -.025em; font-weight: 800; }
+.cta__text { margin: 14px auto 28px; max-width: 40ch; color: var(--hero-muted); font-size: 19px; }
+
+/* Плашка демо */
+.demo { padding: 28px 0 110px; font-size: 14px; color: var(--muted); background: var(--bg); }
+.demo p { margin: 0 0 6px; max-width: 70ch; }
+
+/* Плавающая кнопка звонка (мобилка) */
+.fab { position: fixed; left: 16px; right: 16px; bottom: max(16px, env(safe-area-inset-bottom)); z-index: 30; display: flex; align-items: center; justify-content: center; gap: 10px; height: 58px; border-radius: 999px; background: var(--accent); color: var(--accent-ink); font-weight: 800; font-size: 18px; text-decoration: none; box-shadow: 0 10px 30px rgba(0,0,0,.25); transform: translateY(140%); transition: transform .25s ease; }
+.fab.is-shown { transform: none; }
+
+/* ===== Планшет и десктоп ===== */
+@media (min-width: 760px) {
+  .wrap { padding: 0 32px; }
+  .hero__in { padding-top: 96px; padding-bottom: 88px; }
+  .has-photo .hero__in { padding-top: 200px; }
+  .hero__actions .btn { flex: 0 0 auto; }
+  .gallery__row { grid-auto-flow: column; grid-auto-columns: 1fr; overflow: visible; max-width: var(--wrap); margin: 0 auto; padding: 0 32px; }
+  .gallery__row img:only-child { grid-column: 1 / -1; aspect-ratio: 21 / 9; }
+  .price-groups { display: block; columns: 2; column-gap: 16px; }
+  .price-groups .pcard { break-inside: avoid; margin-bottom: 16px; }
+  .praise__list { grid-template-columns: repeat(3, 1fr); }
+  .rating { grid-template-columns: auto 1fr; gap: 48px; }
+  .contacts__grid { grid-template-columns: 5fr 7fr; align-items: stretch; }
+  .section { padding: 96px 0; }
+  .fab { display: none; }
+  .topbar__phone { display: inline; }
+  .no-photo .hero::before { opacity: .9; }
+  .demo { padding-bottom: 32px; }
+}
+@media (min-width: 1100px) {
+  .price-groups { columns: 3; }
+}
+@media (min-width: 760px) {
+  .price-groups--n1 { columns: 1; max-width: 680px; }
+  .price-groups--n2 { columns: 2; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn { transition: none; } }
+
+</style>
+</head>
+<body data-theme="tire" class="has-photo">
+
+<header class="topbar">
+  <div class="wrap topbar__in">
+    <a class="brand" href="#top"><span class="brand__mark" aria-hidden="true">Д</span><span class="brand__name">Диск-28</span></a>
+    <a class="topbar__phone" href="tel:+79145637774">+7 914 563-77-74</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="hero__media"><img src="img/photo-1-800.webp" srcset="img/photo-1-800.webp 800w, img/photo-1.webp 1600w" sizes="(min-width: 760px) 33vw, 82vw" alt="Диск-28: фото 1" fetchpriority="high"></div>
+    <div class="wrap hero__in">
+      <p class="hero__kicker">Шиномонтаж и ремонт дисков · Благовещенск</p>
+      <h1 class="hero__title">Диск-28</h1>
+      <p class="hero__lead">Шиномонтаж, ремонт и правка дисков, замена колодок и масла, ремонт ходовой — в том числе с выездом.</p>
+      <p class="status" data-hours='[[[&quot;08:00&quot;,&quot;20:00&quot;]],[[&quot;08:00&quot;,&quot;20:00&quot;]],[[&quot;08:00&quot;,&quot;20:00&quot;]],[[&quot;08:00&quot;,&quot;20:00&quot;]],[[&quot;08:00&quot;,&quot;20:00&quot;]],[[&quot;08:00&quot;,&quot;20:00&quot;]],[[&quot;08:00&quot;,&quot;20:00&quot;]]]' hidden><span class="status__dot"></span><span class="status__text"></span></p>
+      <div class="hero__actions">
+        <a class="btn btn--primary" href="tel:+79145637774"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Позвонить</a>
+        <a class="btn btn--ghost" href="https://yandex.ru/maps/?rtext=~50.288515,127.502206&amp;rtt=auto" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Маршрут</a>
+      </div>
+      <a class="hero__phone" href="tel:+79145637774">+7 914 563-77-74</a>
+      <ul class="facts"><li>★ 5,0 · 563 оценок в 2ГИС</li><li>Без выходных</li></ul>
+    </div>
+  </section>
+
+  <section class="gallery" aria-label="Фото"><div class="gallery__row"><img src="img/photo-2-800.webp" srcset="img/photo-2-800.webp 800w, img/photo-2.webp 1600w" sizes="(min-width: 760px) 33vw, 82vw" alt="Диск-28: фото 2" loading="lazy"><img src="img/photo-3-800.webp" srcset="img/photo-3-800.webp 800w, img/photo-3.webp 1600w" sizes="(min-width: 760px) 33vw, 82vw" alt="Диск-28: фото 3" loading="lazy"></div></section>
+
+  <section class="section prices" id="prices"><div class="wrap">
+<h2 class="section__title">Услуги и цены</h2>
+<p class="section__sub">Точную стоимость назовут по телефону — она зависит от работы и размера колёс.</p><div class="price-groups price-groups--n1"><div class="pcard"><h3 class="pcard__title">Что делаем</h3><div class="prow"><span class="prow__name">Проточка тормозных дисков</span></div><div class="prow"><span class="prow__name">Аренда колёс</span></div><div class="prow"><span class="prow__name">Выкуп автошин б/у</span></div><div class="prow"><span class="prow__name">Продажа автошин б/у</span></div><div class="prow"><span class="prow__name">Покраска дисков</span></div><div class="prow"><span class="prow__name">Замена колодок</span></div><div class="prow"><span class="prow__name">Сварка дисков</span></div><div class="prow"><span class="prow__name">Выездной шиномонтаж</span></div><div class="prow"><span class="prow__name">Ремонт порезов</span></div><div class="prow"><span class="prow__name">Правка / Прокатка дисков</span></div></div></div><p class="no-prices">Цены уточняйте по телефону — ответим сразу.</p></div></section>
+
+  <section class="section praise"><div class="wrap"><h2 class="section__title">За что нас хвалят</h2><p class="section__sub">По отзывам клиентов в 2ГИС.</p><ol class="praise__list"><li>Быстро переобувают колёса</li><li>Ремонтируют и правят диски, восстанавливая геометрию</li><li>Мастера вежливые, всё объясняют и не навязывают лишнего</li></ol></div></section>
+
+  <section class="section reviews"><div class="wrap rating">
+<div><div class="rating__score"><span class="rating__num">5,0</span><span class="rating__stars" aria-hidden="true">★★★★★</span></div>
+<p class="rating__count">563 оценок и 482 отзывов в 2ГИС</p></div>
+<div><p class="rating__text">Клиенты отмечают, что колёса переобувают быстро и аккуратно, а диски правят с восстановлением геометрии. Мастера всё объясняют и не предлагают лишнего.</p><a class="rating__link" href="https://2gis.ru/blagoveshensk/firm/70000001063790235/tab/reviews" target="_blank" rel="noopener nofollow">Читать отзывы в 2ГИС →</a></div>
+</div></section>
+
+  <section class="section contacts" id="contacts">
+    <div class="wrap contacts__grid">
+      <div>
+        <h2 class="section__title">Как нас найти</h2>
+        <dl class="info">
+          <div><dt>Адрес</dt><dd>Благовещенск, Студенческая улица, 13/5</dd></div>
+          <div><dt>Часы работы</dt><dd><ul class="hours"><li>Пн-Вс 08:00-20:00</li></ul></dd></div>
+          <div><dt>Телефон</dt><dd><a href="tel:+79145637774">+7 914 563-77-74</a></dd></div>
+          <div><dt>Написать</dt><dd class="msg"><a href="https://t.me/disk_28" target="_blank" rel="noopener nofollow">Telegram</a><a href="https://max.ru/join/gfBpslJZui_KnbSzbgj94DOpgw8yvJramzDaZroM_Ng" target="_blank" rel="noopener nofollow">MAX</a><a href="https://wa.me/79145637774" target="_blank" rel="noopener nofollow">WhatsApp</a></dd></div>
+          <div><dt>Оплата</dt><dd>Наличный расчёт, перевод с карты, оплата по qr-коду</dd></div>
+        </dl>
+        <a class="btn btn--outline" href="https://yandex.ru/maps/?rtext=~50.288515,127.502206&amp;rtt=auto" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Построить маршрут</a>
+      </div>
+      <div class="map">
+        <iframe title="Карта: Студенческая улица, 13/5" src="https://yandex.ru/map-widget/v1/?ll=127.502206,50.288515&amp;z=16&amp;pt=127.502206,50.288515,pm2rdm" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <section class="section cta">
+    <div class="wrap cta__in">
+      <h2 class="cta__title">Позвоните в «Диск-28»</h2>
+      <p class="cta__text">Расскажите, что нужно сделать с колёсами или дисками, — подскажем по работам и стоимости.</p>
+      <a class="btn btn--primary btn--big" href="tel:+79145637774"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>+7 914 563-77-74</a>
+    </div>
+  </section>
+</main>
+
+<footer class="demo">
+  <div class="wrap">
+    <p>Демо-концепт сайта для «Диск-28». Подготовил Владислав (Telegram <a href="https://t.me/Valtera_Batolt" target="_blank" rel="noopener">@Valtera_Batolt</a>, +7 928 151-35-99) как предложение, не является официальным сайтом. Удалим по первой просьбе. Фото из открытой карточки организации.</p>
+    <p class="demo__src">Источник данных: <a href="https://2gis.ru/blagoveshensk/firm/70000001063790235" target="_blank" rel="noopener nofollow">открытая карточка организации в 2ГИС</a>.</p>
+  </div>
+</footer>
+
+<a class="fab" href="tel:+79145637774" aria-label="Позвонить: +7 914 563-77-74"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg><span>Позвонить</span></a>
+
+<script>
+// Плавающая кнопка звонка - только когда кнопки первого экрана ушли из вида
+(function () {
+  var fab = document.querySelector('.fab'), target = document.querySelector('.hero__actions');
+  if (!fab || !target || !('IntersectionObserver' in window)) { if (fab) fab.classList.add('is-shown'); return; }
+  new IntersectionObserver(function (e) { fab.classList.toggle('is-shown', !e[0].isIntersecting); }).observe(target);
+})();
+// Бейдж "Открыто до ..." по часам работы. Время Благовещенска: UTC+9.
+(function () {
+  var el = document.querySelector('.status'); if (!el) return;
+  var h; try { h = JSON.parse(el.dataset.hours); } catch (e) { return; }
+  if (!h) return;
+  var now = new Date(Date.now() + 9 * 3600e3);
+  var day = (now.getUTCDay() + 6) % 7, min = now.getUTCHours() * 60 + now.getUTCMinutes();
+  var toMin = function (s) { var p = s.split(':'); return +p[0] * 60 + +p[1]; };
+  var names = ['в понедельник', 'во вторник', 'в среду', 'в четверг', 'в пятницу', 'в субботу', 'в воскресенье'];
+  var text = '', open = false;
+  if (h.all) { text = 'Открыто круглосуточно'; open = true; }
+  else {
+    (h[day] || []).forEach(function (s) {
+      var f = toMin(s[0]), t = toMin(s[1]); if (t <= f) t += 1440;
+      if (min >= f && min < t) { open = true; text = 'Открыто до ' + s[1]; }
+      else if (min < f && !open && !text) text = 'Откроется сегодня в ' + s[0];
+    });
+    for (var k = 1; !open && !text && k <= 7; k++) {
+      var d = h[(day + k) % 7];
+      if (d && d.length) text = 'Откроется ' + (k === 1 ? 'завтра' : names[(day + k) % 7]) + ' в ' + d[0][0];
+    }
+  }
+  if (!text) return;
+  el.querySelector('.status__text').textContent = text;
+  el.classList.toggle('is-open', open);
+  el.hidden = false;
+})();
+</script>
+</body>
+</html>
